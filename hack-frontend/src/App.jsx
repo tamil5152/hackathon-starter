@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 function App() {
   const [msg, setMsg] = useState('loading...');
   useEffect(() => {
-    fetch('http://localhost:4000/api/hello')
+    fetch("https://hack-backend.onrender.com/api/hello")
       .then(r => r.json())
       .then(d => setMsg(d.msg + ' — ' + d.time))
       .catch(e => setMsg('fetch error: ' + e.message));
